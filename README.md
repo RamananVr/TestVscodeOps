@@ -1,26 +1,64 @@
-# Soc Ops
+# 🎯 Soc Ops — Social Bingo
 
-Social Bingo game for in-person mixers. Find people who match the questions and get 5 in a row!
+**Break the ice. Find your people. Get 5 in a row.**
 
-<!-- You can remove this message when updating the readme as part of the workshop -->
-👉 **[Follow the Lab Guide](.lab/GUIDE.md)** for instructions on how to set up and customize the game.
+Soc Ops is a fast, mobile-friendly bingo game built for in-person mixers, team offsites, and social events. Each square holds a prompt like *"has lived in another country"* or *"can juggle"* — mingle with the crowd, tap the square when you find a match, and race to complete a row, column, or diagonal!
 
+---
 
-## Prerequisites
+## ✨ Features
 
-- [Node.js 22](https://nodejs.org/) or higher
+- **5×5 bingo board** with randomized prompts every game
+- **Free center space** to get you started
+- **Win detection** for rows, columns, and diagonals
+- **Celebration modal** when you hit BINGO
+- **Mobile-first design** — built to be played on your phone
+- **Zero accounts, zero backend** — runs entirely in the browser
 
-## Run
+## 🚀 Quick Start
+
+> **Requires [Node.js 22+](https://nodejs.org/)**
 
 ```bash
+# Install dependencies
 npm install
+
+# Launch the dev server
 npm run dev
 ```
 
-## Build
+Open the local URL shown in your terminal and start playing.
+
+## 🏗️ Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Framework | React 19 |
+| Language | TypeScript 5.9 |
+| Styling | Tailwind CSS 4 |
+| Bundler | Vite 7 |
+| Testing | Vitest + Testing Library |
+
+## 🧪 Tests
+
+```bash
+npm test
+```
+
+## 📦 Build & Deploy
 
 ```bash
 npm run build
 ```
 
-Deploys automatically to GitHub Pages on push to `main`.
+Production output lands in `dist/`. Deploys automatically to **GitHub Pages** on push to `main`.
+
+## 🎨 Customization
+
+Swap the prompts in [`src/data/questions.ts`](src/data/questions.ts) to match your event's theme — team trivia, conference icebreakers, holiday parties, you name it.
+
+👉 **[Follow the Lab Guide](.lab/GUIDE.md)** for a step-by-step walkthrough on setting up and personalizing the game.
+
+## 📄 License
+
+[MIT](LICENSE)
